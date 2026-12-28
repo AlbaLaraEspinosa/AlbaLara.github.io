@@ -1,288 +1,766 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Página profesional de Alba Lara Espinosa, Integradora Social y Maestra de Educación Infantil." />
-  <title>Alba Lara Espinosa - Perfil Profesional</title>
-
-  <!-- Google Fonts -->
+  <meta name="description" content="Portfolio profesional de Alba Lara Espinosa, maestra de Educación Infantil e integradora social." />
+  <title>Alba Lara Espinosa | Educación e inclusión</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
-
-  <!-- AOS (Animate On Scroll) -->
-  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
-
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet" />
   <style>
+    :root {
+      --ink: #17324d;
+      --ink-soft: #5d6b79;
+      --cream: #f7f4ed;
+      --paper: #fffdfa;
+      --coral: #ef7d6a;
+      --coral-dark: #ce604d;
+      --sage: #a6bda7;
+      --sage-pale: #edf3eb;
+      --line: #e8e4dc;
+      --white: #fff;
+      --shadow: 0 18px 50px rgba(23, 50, 77, .10);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
     body {
-      font-family: 'Roboto', sans-serif;
       margin: 0;
-      padding: 0;
-      background-color: #FFFFFF;
-      color: #1A1A1A;
-      line-height: 1.6;
+      font-family: "DM Sans", sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.65;
     }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    .container { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
 
-    nav ul {
-      display: flex;
-      list-style: none;
-      background-color: #00BFA6;
-      margin: 0;
-      padding: 10px 20px;
-      justify-content: center;
-      flex-wrap: wrap;
+    .site-header {
+      position: fixed;
+      z-index: 100;
+      inset: 0 0 auto;
+      height: 72px;
+      background: rgba(255, 253, 250, .92);
+      border-bottom: 1px solid rgba(232, 228, 220, .75);
+      backdrop-filter: blur(14px);
     }
-
-    nav ul li {
-      margin: 5px 15px;
-    }
-
-    nav ul li a {
-      color: white;
-      text-decoration: none;
-      font-weight: bold;
-    }
-
-    nav ul li a:hover {
-      text-decoration: underline;
-    }
-
-    header {
-      background-color: #00BFA6;
-      color: #ffffff;
-      padding: 40px 20px;
-      text-align: center;
-    }
-
-    header .header-content {
+    .nav {
+      height: 72px;
       display: flex;
       align-items: center;
-      justify-content: center;
-      text-align: left;
-      flex-wrap: wrap;
+      justify-content: space-between;
     }
-
-    header .header-content img {
-      width: 120px;
-      height: auto;
-      border-radius: 50%;
-      margin-right: 20px;
-      box-shadow: 0 4px 8px rgba(0, 191, 166, 0.6);
-    }
-
-    header h1 {
-      margin-bottom: 10px;
-      font-size: 2.8rem;
-    }
-
-    main {
-      padding: 20px;
-      max-width: 900px;
-      margin: auto;
-    }
-
-    section {
-      margin-bottom: 40px;
-    }
-
-    h2 {
-      color: #1A1A1A;
-      border-bottom: 2px solid #00BFA6;
-      padding-bottom: 5px;
-      margin-bottom: 15px;
-      font-size: 2rem;
-    }
-
-    ul {
-      padding-left: 20px;
-    }
-
-    li {
-      margin-bottom: 10px;
-    }
-
-    a {
-      color: #3210dc;
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
       text-decoration: none;
-      transition: color 0.3s ease;
+      font-family: "Manrope", sans-serif;
+      font-weight: 800;
+      letter-spacing: -.02em;
     }
-
-    a:hover {
-      color: #008C86;
-      text-decoration: underline;
-    }
-
-    .contact-info {
-      list-style: none;
-      padding: 0;
-    }
-
-    footer {
-      background-color: #f0f0f0;
-      color: #555;
-      text-align: center;
-      padding: 15px 10px;
-      font-size: 0.9rem;
-    }
-
-    .copy-btn {
-      margin-left: 10px;
-      padding: 5px 12px;
-      font-size: 0.9rem;
-      background-color: #00BFA6;
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--coral);
       color: white;
-      border: none;
-      border-radius: 4px;
-      cursor: pointer;
+      font-size: .9rem;
+    }
+    .nav-links { display: flex; align-items: center; gap: 28px; }
+    .nav-links a {
       position: relative;
-      transition: background-color 0.3s ease;
-      user-select: none;
+      text-decoration: none;
+      font-size: .92rem;
+      font-weight: 600;
+      color: var(--ink-soft);
     }
-
-    .copy-btn:hover {
-      background-color: #008c7a;
-    }
-
-    .copy-tooltip {
-      opacity: 0;
-      visibility: hidden;
-      background-color: #333;
-      color: #fff;
-      border-radius: 4px;
-      padding: 4px 8px;
-      font-size: 0.8rem;
+    .nav-links a::after {
+      content: "";
       position: absolute;
-      margin-left: 8px;
-      top: 50%;
-      transform: translateY(-50%);
-      transition: opacity 0.3s ease;
-      pointer-events: none;
-      white-space: nowrap;
-      z-index: 10;
+      left: 0;
+      right: 100%;
+      bottom: -8px;
+      height: 2px;
+      background: var(--coral);
+      transition: right .25s ease;
+    }
+    .nav-links a:hover::after, .nav-links a.active::after { right: 0; }
+    .nav-links .nav-cv {
+      padding: 10px 16px;
+      border: 1px solid var(--ink);
+      border-radius: 999px;
+      color: var(--ink);
+    }
+    .nav-links .nav-cv::after { display: none; }
+    .nav-links .nav-cv:hover { background: var(--ink); color: white; }
+    .menu-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border: 0;
+      background: transparent;
+      color: var(--ink);
+      font-size: 1.5rem;
+      cursor: pointer;
     }
 
-    .show-tooltip {
-      opacity: 1 !important;
-      visibility: visible !important;
+    .hero {
+      min-height: 720px;
+      padding: 150px 0 84px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 82% 20%, rgba(166, 189, 167, .24), transparent 22rem),
+        linear-gradient(135deg, var(--cream) 0%, #fff 100%);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.08fr .92fr;
+      align-items: center;
+      gap: 70px;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 18px;
+      color: var(--coral-dark);
+      font-size: .78rem;
+      font-weight: 800;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before { content: ""; width: 32px; height: 2px; background: var(--coral); }
+    h1, h2, h3 { font-family: "Manrope", sans-serif; line-height: 1.12; }
+    h1 {
+      max-width: 720px;
+      margin: 0;
+      font-size: clamp(3.2rem, 7vw, 6.3rem);
+      letter-spacing: -.065em;
+    }
+    .hero-name { color: var(--coral); }
+    .hero-lead {
+      max-width: 590px;
+      margin: 28px 0 34px;
+      color: var(--ink-soft);
+      font-size: clamp(1.05rem, 2vw, 1.25rem);
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 52px;
+      padding: 0 21px;
+      border: 1px solid var(--ink);
+      border-radius: 999px;
+      background: var(--ink);
+      color: white;
+      text-decoration: none;
+      font-weight: 700;
+      transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+    }
+    .button:hover { transform: translateY(-2px); box-shadow: 0 12px 24px rgba(23,50,77,.16); }
+    .button-secondary { background: transparent; color: var(--ink); }
+    .button-secondary:hover { background: white; }
+    .hero-visual { position: relative; min-height: 520px; }
+    .portrait-frame {
+      position: absolute;
+      width: 84%;
+      height: 500px;
+      right: 0;
+      bottom: 0;
+      overflow: hidden;
+      border-radius: 240px 240px 28px 28px;
+      background: var(--sage-pale);
+      box-shadow: var(--shadow);
+    }
+    .portrait-frame img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; }
+    .portrait-dot {
+      position: absolute;
+      width: 130px;
+      height: 130px;
+      left: 0;
+      top: 18px;
+      border: 18px solid var(--coral);
+      border-radius: 50%;
+    }
+    .portrait-card {
+      position: absolute;
+      left: -12px;
+      bottom: 34px;
+      width: 210px;
+      padding: 18px 20px;
+      border-radius: 16px;
+      background: white;
+      box-shadow: var(--shadow);
+    }
+    .portrait-card strong { display: block; font-family: "Manrope", sans-serif; font-size: 1.1rem; }
+    .portrait-card span { color: var(--ink-soft); font-size: .86rem; }
+
+    section { padding: 100px 0; }
+    .section-heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 30px;
+      margin-bottom: 44px;
+    }
+    .section-heading h2 {
+      margin: 0;
+      font-size: clamp(2.2rem, 5vw, 4rem);
+      letter-spacing: -.045em;
+    }
+    .section-heading p { max-width: 390px; margin: 0; color: var(--ink-soft); }
+
+    .about { background: white; }
+    .about-grid { display: grid; grid-template-columns: .72fr 1.28fr; gap: 80px; }
+    .about-kicker {
+      font-family: "Manrope", sans-serif;
+      color: var(--coral);
+      font-size: 1.1rem;
+      font-weight: 800;
+    }
+    .about-copy { font-size: clamp(1.35rem, 2.5vw, 2rem); line-height: 1.5; letter-spacing: -.025em; }
+    .about-copy p { margin: 0; }
+    .values {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 38px;
+    }
+    .value {
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--paper);
+    }
+    .value strong { display: block; font-family: "Manrope", sans-serif; margin-bottom: 5px; }
+    .value span { color: var(--ink-soft); font-size: .88rem; }
+
+    .experience { background: var(--cream); }
+    .timeline { position: relative; }
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 180px;
+      top: 8px;
+      bottom: 8px;
+      width: 1px;
+      background: #d4d0c5;
+    }
+    .timeline-item {
+      position: relative;
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 54px;
+      padding: 0 0 38px;
+    }
+    .timeline-item:last-child { padding-bottom: 0; }
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: 174px;
+      top: 10px;
+      width: 13px;
+      height: 13px;
+      border: 3px solid var(--cream);
+      border-radius: 50%;
+      background: var(--coral);
+      box-shadow: 0 0 0 1px var(--coral);
+    }
+    .timeline-date { padding-top: 4px; color: var(--ink-soft); font-size: .84rem; font-weight: 700; }
+    .timeline-content {
+      padding: 24px 26px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--paper);
+    }
+    .timeline-content h3 { margin: 0 0 7px; font-size: 1.22rem; }
+    .timeline-content p { margin: 0; color: var(--ink-soft); }
+    .timeline-details {
+      margin: 12px 0 0;
+      padding-left: 18px;
+      color: var(--ink-soft);
+    }
+    .timeline-details li { margin: 5px 0; }
+    .role-tag {
+      display: inline-block;
+      margin-bottom: 12px;
+      padding: 5px 9px;
+      border-radius: 999px;
+      background: var(--sage-pale);
+      color: #58705a;
+      font-size: .72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+    }
+
+    .formation-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .formation-card {
+      min-height: 230px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 30px;
+      border-radius: 20px;
+      background: var(--sage-pale);
+    }
+    .formation-card:nth-child(2) { background: #fff0ec; }
+    .formation-card .number { color: var(--coral); font-family: "Manrope", sans-serif; font-size: .82rem; font-weight: 800; }
+    .formation-card h3 { max-width: 420px; margin: 18px 0 8px; font-size: 1.45rem; }
+    .formation-card p { margin: 0; color: var(--ink-soft); }
+
+    .certifications { background: var(--paper); }
+    .certification-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .certification-card {
+      display: grid;
+      grid-template-columns: 48px 1fr;
+      gap: 16px;
+      align-items: start;
+      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: white;
+    }
+    .certification-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+    .certification-icon {
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      border-radius: 12px;
+      background: var(--sage-pale);
+      color: #58705a;
+      font-family: "Manrope", sans-serif;
+      font-weight: 800;
+    }
+    .certification-card h3 { margin: 0 0 5px; font-size: 1.02rem; }
+    .certification-card p { margin: 0; color: var(--ink-soft); font-size: .88rem; }
+
+    .skills { background: var(--ink); color: white; }
+    .skills .section-heading p { color: #b9c5cf; }
+    .skills-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: 70px; align-items: start; }
+    .skill-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .skill {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-height: 66px;
+      padding: 13px 16px;
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 12px;
+    }
+    .skill-icon {
+      width: 38px;
+      height: 38px;
+      flex: 0 0 auto;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--coral);
+      font-size: .9rem;
+    }
+    .language-card {
+      padding: 28px;
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 18px;
+    }
+    .language-card h3 { margin: 0 0 18px; }
+    .language { display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.10); }
+    .language:last-child { border: 0; }
+    .language span:last-child { color: #b9c5cf; }
+
+    .contact {
+      padding: 78px 0;
+      background: var(--coral);
+      color: white;
+    }
+    .contact-grid { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 40px; }
+    .contact h2 { margin: 0 0 10px; font-size: clamp(2.3rem, 5vw, 4.2rem); letter-spacing: -.05em; }
+    .contact p { margin: 0; color: #fff4f1; }
+    .contact-actions { display: flex; gap: 10px; }
+    .contact-actions .button { border-color: white; background: white; color: var(--ink); }
+    .contact-actions .button-secondary { background: transparent; color: white; }
+    .contact-actions .button-secondary:hover { background: rgba(255,255,255,.10); }
+
+    footer { padding: 28px 0; background: #10283d; color: #b9c5cf; font-size: .86rem; }
+    .footer-grid { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    .social-link { color: white; text-decoration: none; font-weight: 700; }
+
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.visible { opacity: 1; transform: none; }
+
+    @media (max-width: 900px) {
+      .nav-links {
+        position: fixed;
+        inset: 72px 20px auto;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 10px;
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        background: white;
+        box-shadow: var(--shadow);
+      }
+      .nav-links.open { display: flex; }
+      .nav-links a { padding: 13px 14px; }
+      .nav-links a::after { display: none; }
+      .menu-toggle { display: grid; place-items: center; }
+      .hero { min-height: auto; padding-top: 130px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+      .hero-visual { width: min(520px, 100%); margin-inline: auto; }
+      .about-grid, .skills-grid { grid-template-columns: 1fr; gap: 34px; }
+      .contact-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 680px) {
+      .container { width: min(100% - 32px, 1120px); }
+      .brand-name { display: none; }
+      .hero { padding: 116px 0 64px; }
+      h1 { font-size: clamp(3rem, 16vw, 4.7rem); }
+      .hero-lead { margin-top: 20px; }
+      .hero-visual { min-height: 420px; }
+      .portrait-frame { height: 400px; width: 88%; }
+      .portrait-dot { width: 92px; height: 92px; border-width: 12px; }
+      .portrait-card { left: 0; bottom: 18px; width: 180px; }
+      section { padding: 72px 0; }
+      .section-heading { align-items:start; flex-direction: column; margin-bottom: 30px; }
+      .values, .formation-grid, .certification-grid, .skill-list { grid-template-columns: 1fr; }
+      .certification-card:last-child { grid-column: auto; }
+      .timeline::before { left: 6px; }
+      .timeline-item { grid-template-columns: 1fr; gap: 8px; padding-left: 30px; }
+      .timeline-item::before { left: 0; top: 8px; }
+      .timeline-date { padding: 0; }
+      .timeline-content { margin-top: 4px; }
+      .contact-actions { flex-wrap: wrap; }
+      .footer-grid { flex-direction: column; text-align: center; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
     }
   </style>
 </head>
-
 <body>
-  <nav>
-    <ul>
-      <li><a href="#sobre-mi">Sobre mí</a></li>
-      <li><a href="#formacion">Formación</a></li>
-      <li><a href="#experiencia">Experiencia</a></li>
-      <li><a href="#idiomas">Idiomas</a></li>
-      <li><a href="#expectativas">Expectativas</a></li>
-      <li><a href="#contacto">Contacto</a></li>
-      <li><a href="#cv">Descargar CV</a></li>
-    </ul>
-  </nav>
-
-  <header data-aos="fade-down">
-    <div class="header-content">
-      <img src="Foto.jpeg" alt="Foto de Alba Lara Espinosa" />
-      <div>
-        <h1>Alba Lara Espinosa</h1>
-        <p>Integradora Social | Maestra de Educación Infantil</p>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">
+        <span class="brand-mark">AL</span>
+        <span class="brand-name">Alba Lara</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#formacion">Formación</a>
+        <a href="#certificaciones">Certificaciones</a>
+        <a href="#competencias">Competencias</a>
+        <a class="nav-cv" href="CV-Alba-Lara.pdf" download>Descargar CV</a>
       </div>
-    </div>
+    </nav>
   </header>
 
   <main>
-    <section id="sobre-mi" data-aos="fade-up">
-      <h2>Sobre mí</h2>
-      <p>Graduada en Educación Infantil y Técnica en Integración Social, con vocación por la atención a la infancia y la inclusión educativa. Me caracterizo por ser una persona empática, responsable y comprometida con el desarrollo integral de los niños y niñas, creando entornos seguros y afectivos donde puedan crecer con confianza.</p>
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Educación &amp; inclusión</p>
+          <h1>Alba Lara <span class="hero-name">Espinosa</span></h1>
+          <p class="hero-lead">Maestra de Educación Infantil e integradora social. Creo entornos seguros, afectivos y accesibles donde cada niña y niño puede aprender y desarrollarse.</p>
+          <div class="hero-actions">
+            <a class="button" href="#experiencia">Conoce mi experiencia <span aria-hidden="true">↓</span></a>
+            <a class="button button-secondary" href="#contacto">Contactar</a>
+          </div>
+        </div>
+        <div class="hero-visual reveal" aria-label="Retrato profesional">
+          <div class="portrait-dot" aria-hidden="true"></div>
+          <div class="portrait-frame">
+            <img src="Foto.jpeg" alt="Alba Lara Espinosa" />
+          </div>
+          <div class="portrait-card">
+            <strong>Vocación educativa</strong>
+            <span>Inclusión desde la infancia</span>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section id="formacion" data-aos="fade-up">
-      <h2>Formación Académica</h2>
-      <ul>
-        <li><strong>Grado en Educación Infantil</strong> – Universidad de Granada</li>
-        <li><strong>Técnico Superior en Integración Social</strong> – IES Sierra Bermeja, Málaga</li>
-      </ul>
+    <section class="about" id="sobre-mi">
+      <div class="container about-grid reveal">
+        <div>
+          <p class="about-kicker">Sobre mí</p>
+        </div>
+        <div>
+          <div class="about-copy">
+            <p>Soy una profesional comprometida con la atención a la infancia y la inclusión educativa. Mi trabajo combina cercanía, responsabilidad y una mirada individualizada a las necesidades de cada alumno.</p>
+          </div>
+          <div class="values">
+            <div class="value"><strong>Empatía</strong><span>Escucha y acompañamiento</span></div>
+            <div class="value"><strong>Compromiso</strong><span>Responsabilidad cotidiana</span></div>
+            <div class="value"><strong>Inclusión</strong><span>Atención a la diversidad</span></div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section id="experiencia" data-aos="fade-up">
-      <h2>Experiencia Laboral</h2>
-      <ul>
-        <li><strong>Febrero 2025 - Mayo 2025:</strong> Maestra de infantil (prácticas) en colegio Regina Mundi, Granada</li>
-        <li><strong>Octubre 2023 - Diciembre 2023:</strong> Maestra de infantil (prácticas) en Escuela Infantil Los Ángeles, Granada</li>
-        <li><strong>Octubre 2020 - Septiembre 2021:</strong> Cuidadora infantil</li>
-        <li><strong>Marzo 2019 - Junio 2019:</strong> Integradora social (prácticas) en aula específica en CEIP Axarquía, Vélez-Málaga</li>
-        <li><strong>Junio 2018 - Septiembre 2018:</strong> Ayudante de recepcionista en Camping Laguna Playa, Torre del Mar</li>
-      </ul>
+    <section class="experience" id="experiencia">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2>Experiencia</h2>
+          <p>Experiencia educativa y social aplicada en entornos diferentes, siempre con el alumnado y sus familias en el centro.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-date">Actualidad</div>
+            <div class="timeline-content">
+              <span class="role-tag">Integración social</span>
+              <h3>Integradora Social (PTIS)</h3>
+              <p>Grupo Externa · Vélez-Málaga</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-date">Ene. – Jul. 2026</div>
+            <div class="timeline-content">
+              <span class="role-tag">Integración social</span>
+              <h3>Integradora Social</h3>
+              <p>Asociación Taller de la Amistad · Nerja</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-date">Mar. – Jun. 2025</div>
+            <div class="timeline-content">
+              <span class="role-tag">Ocio y tiempo libre</span>
+              <h3>Monitora</h3>
+              <p>Paraíso Jump · Granada</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-date">Feb. – Mayo 2025</div>
+            <div class="timeline-content">
+              <span class="role-tag">Prácticas</span>
+              <h3>Maestra de Educación Infantil en prácticas</h3>
+              <p>Colegio Regina Mundi · Granada</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-date">Oct. – Dic. 2023</div>
+            <div class="timeline-content">
+              <span class="role-tag">Prácticas</span>
+              <h3>Maestra de Educación Infantil en prácticas</h3>
+              <p>Escuela Infantil Los Ángeles · Granada</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-date">Oct. 2020 – Sep. 2021</div>
+            <div class="timeline-content">
+              <span class="role-tag">Cuidado infantil</span>
+              <h3>Cuidadora infantil</h3>
+              <p>Acompañamiento, cuidado y atención cotidiana de menores.</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-date">Mar. – Jun. 2019</div>
+            <div class="timeline-content">
+              <span class="role-tag">Prácticas</span>
+              <h3>Integradora Social en prácticas</h3>
+              <p>CEIP Axarquía · Vélez-Málaga</p>
+              <p style="margin-top: 10px;">Prácticas de integración social en aula específica.</p>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-date">Jun. – Sep. 2018</div>
+            <div class="timeline-content">
+              <span class="role-tag">Hostelería</span>
+              <h3>Ayudante de recepcionista</h3>
+              <p>Camping Laguna Playa · Torre del Mar</p>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <section id="idiomas" data-aos="fade-up">
-      <h2>Idiomas</h2>
-      <ul>
-        <li><strong>Español:</strong> Nativo</li>
-        <li><strong>Inglés:</strong> Nivel B2 – Aptis</li>
-      </ul>
+    <section id="formacion">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2>Formación</h2>
+          <p>Una base dual en educación y intervención social que aporta una visión integral del desarrollo infantil.</p>
+        </div>
+        <div class="formation-grid">
+          <article class="formation-card reveal">
+            <span class="number">01 / EDUCACIÓN</span>
+            <div>
+              <h3>Grado en Educación Infantil</h3>
+              <p>Universidad de Granada</p>
+            </div>
+          </article>
+          <article class="formation-card reveal">
+            <span class="number">02 / INCLUSIÓN</span>
+            <div>
+              <h3>Técnico Superior en Integración Social</h3>
+              <p>IES Sierra Bermeja · Málaga</p>
+            </div>
+          </article>
+          <article class="formation-card reveal">
+            <span class="number">03 / BACHILLERATO</span>
+            <div>
+              <h3>Bachillerato</h3>
+              <p>IES Almenara · Vélez-Málaga · 2017</p>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <section id="expectativas" data-aos="fade-up">
-      <h2>Expectativas Laborales</h2>
-      <p>
-        Busco formar parte de un equipo educativo donde pueda seguir desarrollando mi vocación, contribuir con ideas innovadoras
-        y participar activamente en el acompañamiento del alumnado desde un enfoque inclusivo, emocional y personalizado.
-      </p>
-      <p>
-        Aspiro a encontrar un entorno profesional que valore el compromiso, la empatía y el trabajo en equipo,
-        y que me permita crecer tanto personal como profesionalmente dentro del ámbito educativo y social.
-      </p> </section>
-
-    <section id="contacto" data-aos="fade-up">
-      <h2>Contacto</h2>
-      <ul class="contact-info">
-        <li>
-          Email: <span id="emailText">albalaraespinosa@gmail.com</span>
-          <button class="copy-btn" onclick="copyToClipboard('emailText', this)">Copiar</button>
-          <span class="copy-tooltip">¡Copiado!</span>
-        </li>
-        <li>
-          LinkedIn: <a href="https://www.linkedin.com/in/alba-lara-espinosa-38273a371/" target="_blank">Alba Lara Espinosa</a>
-        </li>
-        <li>
-          Teléfono: <span id="phoneText">633 691 062</span>
-          <button class="copy-btn" onclick="copyToClipboard('phoneText', this)">Copiar</button>
-          <span class="copy-tooltip">¡Copiado!</span>
-        </li>
-      </ul>
+    <section class="certifications" id="certificaciones">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2>Certificaciones</h2>
+          <p>Formación continua aplicada a la educación, la inclusión y el acompañamiento infantil.</p>
+        </div>
+        <div class="certification-grid">
+          <article class="certification-card reveal">
+            <div class="certification-icon">01</div>
+            <div>
+              <h3>Curso en Neurociencia aplicada a la Educación</h3>
+              <p>Opositer</p>
+            </div>
+          </article>
+          <article class="certification-card reveal">
+            <div class="certification-icon">02</div>
+            <div>
+              <h3>Curso en Metodología de Montessori</h3>
+              <p>Opositer</p>
+            </div>
+          </article>
+          <article class="certification-card reveal">
+            <div class="certification-icon">03</div>
+            <div>
+              <h3>TIC's para Docentes</h3>
+              <p>MasterD</p>
+            </div>
+          </article>
+          <article class="certification-card reveal">
+            <div class="certification-icon">04</div>
+            <div>
+              <h3>Curso de técnicas y procedimientos de limpieza en edificios y espacios abiertos</h3>
+              <p>Cruz Roja Española · Expedición: marzo de 2020</p>
+            </div>
+          </article>
+          <article class="certification-card reveal">
+            <div class="certification-icon">05</div>
+            <div>
+              <h3>Taller de interioridad infantil</h3>
+              <p>Universidad de Granada · Expedición: marzo de 2023</p>
+            </div>
+          </article>
+          <article class="certification-card reveal">
+            <div class="certification-icon">06</div>
+            <div>
+              <h3>Curso de primeros auxilios</h3>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <section id="cv" data-aos="fade-up">
-      <h2>Descargar CV</h2>
-      <p>Puedes descargar mi currículum actualizado en formato PDF aquí:</p>
-      <a href="CV-Alba-Lara.pdf" download class="copy-btn">Descargar CV</a>
+    <section class="skills" id="competencias">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2>Competencias</h2>
+          <p>Herramientas humanas y profesionales para acompañar, incluir y colaborar.</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-list reveal">
+            <div class="skill"><span class="skill-icon">♥</span><strong>Cuidado infantil</strong></div>
+            <div class="skill"><span class="skill-icon">↗</span><strong>Atención a la diversidad</strong></div>
+            <div class="skill"><span class="skill-icon">◎</span><strong>Trabajo en equipo</strong></div>
+            <div class="skill"><span class="skill-icon">✓</span><strong>Responsabilidad</strong></div>
+            <div class="skill"><span class="skill-icon">A</span><strong>Educación infantil</strong></div>
+            <div class="skill"><span class="skill-icon">+</span><strong>Clases particulares</strong></div>
+          </div>
+          <aside class="language-card reveal" aria-label="Idiomas">
+            <h3>Idiomas</h3>
+            <div class="language"><span>Español</span><span>Nativo</span></div>
+            <div class="language"><span>Inglés</span><span>B2 · Aptis</span></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contacto">
+      <div class="container contact-grid reveal">
+        <div>
+          <h2>Hablemos</h2>
+          <p>Disponible para formar parte de equipos educativos y sociales comprometidos con la infancia.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="button" id="email-link" href="mailto:albalaraespinosa@gmail.com">Enviar email</a>
+          <a class="button button-secondary" href="https://www.linkedin.com/in/alba-lara-espinosa-38273a371/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer data-aos="fade-up">
-    <p>&copy; 2025 Alba Lara Espinosa. Todos los derechos reservados.</p>
+  <footer>
+    <div class="container footer-grid">
+      <span>© <span id="year"></span> Alba Lara Espinosa</span>
+      <a class="social-link" href="tel:+34633691062">633 691 062</a>
+    </div>
   </footer>
 
-  <!-- AOS Script -->
-  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
   <script>
-    AOS.init({ duration: 1000, once: true });
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
 
-    function copyToClipboard(id, btn) {
-      const text = document.getElementById(id).textContent;
-      navigator.clipboard.writeText(text).then(() => {
-        const tooltip = btn.nextElementSibling;
-        tooltip.classList.add('show-tooltip');
-        setTimeout(() => {
-          tooltip.classList.remove('show-tooltip');
-        }, 1500);
+    menuToggle.addEventListener("click", () => {
+      const open = navLinks.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(open));
+      menuToggle.textContent = open ? "×" : "☰";
+    });
+
+    navLinks.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
       });
-    }
+    });
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll(".reveal").forEach((element) => revealObserver.observe(element));
+
+    const sections = document.querySelectorAll("main section[id]");
+    const navAnchors = document.querySelectorAll(".nav-links a[href^='#']");
+    const sectionObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          navAnchors.forEach((link) => {
+            link.classList.toggle("active", link.getAttribute("href") === "#" + entry.target.id);
+          });
+        }
+      });
+    }, { rootMargin: "-35% 0px -55%", threshold: 0 });
+    sections.forEach((section) => sectionObserver.observe(section));
+
+    document.getElementById("year").textContent = new Date().getFullYear();
   </script>
 </body>
-
 </html>
